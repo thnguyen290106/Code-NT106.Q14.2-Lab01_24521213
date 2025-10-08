@@ -28,99 +28,108 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.label1 = new System.Windows.Forms.Label();
-            this.txtNumber = new System.Windows.Forms.TextBox();
-            this.btnRead = new System.Windows.Forms.Button();
-            this.btnClear = new System.Windows.Forms.Button();
-            this.btnExit = new System.Windows.Forms.Button();
-            this.label2 = new System.Windows.Forms.Label();
-            this.txtResult = new System.Windows.Forms.TextBox();
-            this.SuspendLayout();
+            label1 = new Label();
+            txtNumber = new TextBox();
+            btnRead = new Button();
+            btnClear = new Button();
+            btnExit = new Button();
+            label2 = new Label();
+            txtResult = new TextBox();
+            SuspendLayout();
             // 
             // label1
             // 
-            this.label1.AutoSize = true;
-            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.Location = new System.Drawing.Point(0, 36);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(313, 26);
-            this.label1.TabIndex = 0;
-            this.label1.Text = "Nhập vào số nguyên từ 0 đến 9";
+            label1.AutoSize = true;
+            label1.Font = new Font("Microsoft Sans Serif", 13.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label1.Location = new Point(0, 45);
+            label1.Name = "label1";
+            label1.Size = new Size(313, 26);
+            label1.TabIndex = 0;
+            label1.Text = "Nhập vào số nguyên từ 0 đến 9";
             // 
             // txtNumber
             // 
-            this.txtNumber.Location = new System.Drawing.Point(347, 41);
-            this.txtNumber.Name = "txtNumber";
-            this.txtNumber.Size = new System.Drawing.Size(133, 22);
-            this.txtNumber.TabIndex = 1;
-            this.txtNumber.TextChanged += new System.EventHandler(this.txtNumber_TextChanged);
+            txtNumber.Location = new Point(347, 51);
+            txtNumber.Margin = new Padding(3, 4, 3, 4);
+            txtNumber.Name = "txtNumber";
+            txtNumber.Size = new Size(133, 27);
+            txtNumber.TabIndex = 1;
+            txtNumber.TextChanged += txtNumber_TextChanged;
             // 
             // btnRead
             // 
-            this.btnRead.Location = new System.Drawing.Point(523, 69);
-            this.btnRead.Name = "btnRead";
-            this.btnRead.Size = new System.Drawing.Size(88, 47);
-            this.btnRead.TabIndex = 2;
-            this.btnRead.Text = "Đọc";
-            this.btnRead.UseVisualStyleBackColor = true;
-            this.btnRead.Click += new System.EventHandler(this.btnRead_Click);
+            btnRead.Font = new Font("Segoe UI", 10.8F);
+            btnRead.Location = new Point(523, 86);
+            btnRead.Margin = new Padding(3, 4, 3, 4);
+            btnRead.Name = "btnRead";
+            btnRead.Size = new Size(97, 69);
+            btnRead.TabIndex = 2;
+            btnRead.Text = "Đọc";
+            btnRead.UseVisualStyleBackColor = true;
+            btnRead.Click += btnRead_Click;
             // 
             // btnClear
             // 
-            this.btnClear.Location = new System.Drawing.Point(523, 159);
-            this.btnClear.Name = "btnClear";
-            this.btnClear.Size = new System.Drawing.Size(88, 49);
-            this.btnClear.TabIndex = 3;
-            this.btnClear.Text = "Xóa";
-            this.btnClear.UseVisualStyleBackColor = true;
-            this.btnClear.Click += new System.EventHandler(this.btnClear_Click);
+            btnClear.Font = new Font("Segoe UI", 10.8F);
+            btnClear.Location = new Point(523, 199);
+            btnClear.Margin = new Padding(3, 4, 3, 4);
+            btnClear.Name = "btnClear";
+            btnClear.Size = new Size(97, 67);
+            btnClear.TabIndex = 3;
+            btnClear.Text = "Xóa";
+            btnClear.UseVisualStyleBackColor = true;
+            btnClear.Click += btnClear_Click;
             // 
             // btnExit
             // 
-            this.btnExit.Location = new System.Drawing.Point(523, 252);
-            this.btnExit.Name = "btnExit";
-            this.btnExit.Size = new System.Drawing.Size(88, 47);
-            this.btnExit.TabIndex = 4;
-            this.btnExit.Text = "Thoát";
-            this.btnExit.UseVisualStyleBackColor = true;
-            this.btnExit.Click += new System.EventHandler(this.btnExit_Click);
+            btnExit.Font = new Font("Segoe UI", 10.8F);
+            btnExit.Location = new Point(523, 315);
+            btnExit.Margin = new Padding(3, 4, 3, 4);
+            btnExit.Name = "btnExit";
+            btnExit.Size = new Size(97, 68);
+            btnExit.TabIndex = 4;
+            btnExit.Text = "Thoát";
+            btnExit.UseVisualStyleBackColor = true;
+            btnExit.Click += btnExit_Click;
             // 
             // label2
             // 
-            this.label2.AutoSize = true;
-            this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label2.Location = new System.Drawing.Point(0, 231);
-            this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(87, 26);
-            this.label2.TabIndex = 5;
-            this.label2.Text = "Kết quả";
+            label2.AutoSize = true;
+            label2.Font = new Font("Microsoft Sans Serif", 13.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label2.Location = new Point(0, 289);
+            label2.Name = "label2";
+            label2.Size = new Size(87, 26);
+            label2.TabIndex = 5;
+            label2.Text = "Kết quả";
             // 
             // txtResult
             // 
-            this.txtResult.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
-            this.txtResult.Location = new System.Drawing.Point(5, 277);
-            this.txtResult.Name = "txtResult";
-            this.txtResult.ReadOnly = true;
-            this.txtResult.Size = new System.Drawing.Size(381, 22);
-            this.txtResult.TabIndex = 6;
-            this.txtResult.TextChanged += new System.EventHandler(this.txtResult_TextChanged);
+            txtResult.BackColor = Color.FromArgb(224, 224, 224);
+            txtResult.Location = new Point(5, 346);
+            txtResult.Margin = new Padding(3, 4, 3, 4);
+            txtResult.Name = "txtResult";
+            txtResult.ReadOnly = true;
+            txtResult.Size = new Size(381, 27);
+            txtResult.TabIndex = 6;
+            txtResult.TextChanged += txtResult_TextChanged;
             // 
             // Bai03
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 450);
-            this.Controls.Add(this.txtResult);
-            this.Controls.Add(this.label2);
-            this.Controls.Add(this.btnExit);
-            this.Controls.Add(this.btnClear);
-            this.Controls.Add(this.btnRead);
-            this.Controls.Add(this.txtNumber);
-            this.Controls.Add(this.label1);
-            this.Name = "Bai03";
-            this.Text = "Bài 03 – Đọc số";
-            this.ResumeLayout(false);
-            this.PerformLayout();
+            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleMode = AutoScaleMode.Font;
+            ClientSize = new Size(800, 562);
+            Controls.Add(txtResult);
+            Controls.Add(label2);
+            Controls.Add(btnExit);
+            Controls.Add(btnClear);
+            Controls.Add(btnRead);
+            Controls.Add(txtNumber);
+            Controls.Add(label1);
+            Margin = new Padding(3, 4, 3, 4);
+            Name = "Bai03";
+            Text = "Bài 03 – Đọc số";
+            ResumeLayout(false);
+            PerformLayout();
 
         }
 

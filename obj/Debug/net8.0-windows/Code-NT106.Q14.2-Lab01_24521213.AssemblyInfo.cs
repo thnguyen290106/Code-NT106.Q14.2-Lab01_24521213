@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Code-NT106.Q14.2-Lab01_24521213")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+436f02cf32aa1cb26add58cef73e086939245d69")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9f43f02212c17e8b2096345946626770c6b2d754")]
 [assembly: System.Reflection.AssemblyProductAttribute("Code-NT106.Q14.2-Lab01_24521213")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Code-NT106.Q14.2-Lab01_24521213")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

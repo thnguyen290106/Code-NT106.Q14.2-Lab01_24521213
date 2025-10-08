@@ -28,100 +28,109 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.txtResult = new System.Windows.Forms.TextBox();
-            this.label2 = new System.Windows.Forms.Label();
-            this.btnExit = new System.Windows.Forms.Button();
-            this.btnClear = new System.Windows.Forms.Button();
-            this.btnRead = new System.Windows.Forms.Button();
-            this.txtNumber = new System.Windows.Forms.TextBox();
-            this.label1 = new System.Windows.Forms.Label();
-            this.SuspendLayout();
+            txtResult = new TextBox();
+            label2 = new Label();
+            btnExit = new Button();
+            btnClear = new Button();
+            btnRead = new Button();
+            txtNumber = new TextBox();
+            label1 = new Label();
+            SuspendLayout();
             // 
             // txtResult
             // 
-            this.txtResult.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
-            this.txtResult.Location = new System.Drawing.Point(7, 300);
-            this.txtResult.Multiline = true;
-            this.txtResult.Name = "txtResult";
-            this.txtResult.ReadOnly = true;
-            this.txtResult.Size = new System.Drawing.Size(525, 138);
-            this.txtResult.TabIndex = 13;
-            this.txtResult.TextChanged += new System.EventHandler(this.txtResult_TextChanged);
+            txtResult.BackColor = Color.FromArgb(224, 224, 224);
+            txtResult.Location = new Point(7, 375);
+            txtResult.Margin = new Padding(3, 4, 3, 4);
+            txtResult.Multiline = true;
+            txtResult.Name = "txtResult";
+            txtResult.ReadOnly = true;
+            txtResult.Size = new Size(525, 172);
+            txtResult.TabIndex = 13;
+            txtResult.TextChanged += txtResult_TextChanged;
             // 
             // label2
             // 
-            this.label2.AutoSize = true;
-            this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label2.Location = new System.Drawing.Point(2, 254);
-            this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(87, 26);
-            this.label2.TabIndex = 12;
-            this.label2.Text = "Kết quả";
+            label2.AutoSize = true;
+            label2.Font = new Font("Microsoft Sans Serif", 13.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label2.Location = new Point(2, 318);
+            label2.Name = "label2";
+            label2.Size = new Size(87, 26);
+            label2.TabIndex = 12;
+            label2.Text = "Kết quả";
             // 
             // btnExit
             // 
-            this.btnExit.Location = new System.Drawing.Point(559, 275);
-            this.btnExit.Name = "btnExit";
-            this.btnExit.Size = new System.Drawing.Size(88, 47);
-            this.btnExit.TabIndex = 11;
-            this.btnExit.Text = "Thoát";
-            this.btnExit.UseVisualStyleBackColor = true;
-            this.btnExit.Click += new System.EventHandler(this.btnExit_Click);
+            btnExit.Font = new Font("Segoe UI", 10.8F);
+            btnExit.Location = new Point(559, 330);
+            btnExit.Margin = new Padding(3, 4, 3, 4);
+            btnExit.Name = "btnExit";
+            btnExit.Size = new Size(105, 61);
+            btnExit.TabIndex = 11;
+            btnExit.Text = "Thoát";
+            btnExit.UseVisualStyleBackColor = true;
+            btnExit.Click += btnExit_Click;
             // 
             // btnClear
             // 
-            this.btnClear.Location = new System.Drawing.Point(559, 170);
-            this.btnClear.Name = "btnClear";
-            this.btnClear.Size = new System.Drawing.Size(88, 49);
-            this.btnClear.TabIndex = 10;
-            this.btnClear.Text = "Xóa";
-            this.btnClear.UseVisualStyleBackColor = true;
-            this.btnClear.Click += new System.EventHandler(this.btnClear_Click);
+            btnClear.Font = new Font("Segoe UI", 10.8F);
+            btnClear.Location = new Point(559, 212);
+            btnClear.Margin = new Padding(3, 4, 3, 4);
+            btnClear.Name = "btnClear";
+            btnClear.Size = new Size(105, 71);
+            btnClear.TabIndex = 10;
+            btnClear.Text = "Xóa";
+            btnClear.UseVisualStyleBackColor = true;
+            btnClear.Click += btnClear_Click;
             // 
             // btnRead
             // 
-            this.btnRead.Location = new System.Drawing.Point(559, 90);
-            this.btnRead.Name = "btnRead";
-            this.btnRead.Size = new System.Drawing.Size(88, 47);
-            this.btnRead.TabIndex = 9;
-            this.btnRead.Text = "Đọc";
-            this.btnRead.UseVisualStyleBackColor = true;
-            this.btnRead.Click += new System.EventHandler(this.btnRead_Click);
+            btnRead.Font = new Font("Segoe UI", 10.8F);
+            btnRead.Location = new Point(559, 112);
+            btnRead.Margin = new Padding(3, 4, 3, 4);
+            btnRead.Name = "btnRead";
+            btnRead.Size = new Size(105, 70);
+            btnRead.TabIndex = 9;
+            btnRead.Text = "Đọc";
+            btnRead.UseVisualStyleBackColor = true;
+            btnRead.Click += btnRead_Click;
             // 
             // txtNumber
             // 
-            this.txtNumber.Location = new System.Drawing.Point(422, 59);
-            this.txtNumber.Name = "txtNumber";
-            this.txtNumber.Size = new System.Drawing.Size(204, 22);
-            this.txtNumber.TabIndex = 8;
-            this.txtNumber.TextChanged += new System.EventHandler(this.txtNumber_TextChanged);
+            txtNumber.Location = new Point(422, 74);
+            txtNumber.Margin = new Padding(3, 4, 3, 4);
+            txtNumber.Name = "txtNumber";
+            txtNumber.Size = new Size(204, 27);
+            txtNumber.TabIndex = 8;
+            txtNumber.TextChanged += txtNumber_TextChanged;
             // 
             // label1
             // 
-            this.label1.AutoSize = true;
-            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.Location = new System.Drawing.Point(2, 59);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(370, 26);
-            this.label1.TabIndex = 7;
-            this.label1.Text = "Nhập vào số nguyên tối đa 12 chữ số";
+            label1.AutoSize = true;
+            label1.Font = new Font("Microsoft Sans Serif", 13.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label1.Location = new Point(2, 74);
+            label1.Name = "label1";
+            label1.Size = new Size(370, 26);
+            label1.TabIndex = 7;
+            label1.Text = "Nhập vào số nguyên tối đa 12 chữ số";
             // 
             // Bai3
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 450);
-            this.Controls.Add(this.txtResult);
-            this.Controls.Add(this.label2);
-            this.Controls.Add(this.btnExit);
-            this.Controls.Add(this.btnClear);
-            this.Controls.Add(this.btnRead);
-            this.Controls.Add(this.txtNumber);
-            this.Controls.Add(this.label1);
-            this.Name = "Bai3";
-            this.Text = "Bài 3.1 - Đọc số nâng cao";
-            this.ResumeLayout(false);
-            this.PerformLayout();
+            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleMode = AutoScaleMode.Font;
+            ClientSize = new Size(800, 562);
+            Controls.Add(txtResult);
+            Controls.Add(label2);
+            Controls.Add(btnExit);
+            Controls.Add(btnClear);
+            Controls.Add(btnRead);
+            Controls.Add(txtNumber);
+            Controls.Add(label1);
+            Margin = new Padding(3, 4, 3, 4);
+            Name = "Bai3";
+            Text = "Bài 3.1 - Đọc số nâng cao";
+            ResumeLayout(false);
+            PerformLayout();
 
         }
 
